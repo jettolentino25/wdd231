@@ -1,0 +1,32 @@
+body {
+    margin: 0 auto;
+    max-width: 48rem;
+    padding: 2rem 1rem;
+    background-color: #FAF7EE;
+    color: #10263A;
+    font-family: "Raleway", sans-serif;
+    line-height: 1.6;
+}
+
+h1 {
+    font-size: clamp(2rem, 5vw, 3.25rem);
+    line-height: 1.1;
+    border-bottom: 3px solid #B28A4A;
+    padding-bottom: 0.75rem;
+}
+
+h1,
+h2 {
+    font-weight: 300;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+section {
+    margin-block: 1.5rem;
+}
+
+figure img {
+    max-width: 100%;
+    height: auto;
+}

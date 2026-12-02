@@ -17,13 +17,16 @@ h1 {
 
 h1,
 h2 {
-    font-weight: 300;
     text-transform: uppercase;
     letter-spacing: 0.04em;
 }
 
-section {
-    margin-block: 1.5rem;
+h1 {
+    font-weight: 700;
+}
+
+h2 {
+    font-weight: 300;
 }
 
 figure img {

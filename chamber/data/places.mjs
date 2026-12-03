@@ -30,5 +30,13 @@ export const places = [
         "image": "images/ugbo.webp",
         "alt": "Ugbo Street in Tondo, Manila",
         "description": "Explore the street food stalls along Ugbo Street in Tondo."
+       },
+    {
+        "id": "ermita",
+        "name": "Ermita",
+        "address": "Ermita, Manila",
+        "image": "images/ermita.webp",
+        "alt": "View of Ermita in Manila",
+        "description": "Explore a Manila district that includes Rizal Park and is close to the Manila Bay waterfront."
     }
 ];

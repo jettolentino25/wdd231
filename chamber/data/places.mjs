@@ -54,6 +54,14 @@ export const places = [
         "image": "images/sampaloc-bike-works.webp",
         "alt": "A person holding a blue bicycle outside a bike shop",
         "description": "Explore Sampaloc and its neighborhood shops, including local bicycle shops."
+    },
+    {
+        "id": "escolta-cafe",
+        "name": "Escolta Café",
+        "address": "Unit G3A, Burke Building, Escolta corner Burke Street, Binondo, Manila 1006",
+        "image": "images/escolta-cafe.webp",
+        "alt": "Café interior with tables and chairs",
+        "description": "Stop for coffee and pastries while exploring Escolta Street."
     }
 ];
 

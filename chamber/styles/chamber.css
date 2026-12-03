@@ -144,7 +144,7 @@ main {
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
 }
 
-#member-list > section {
+#member-list>section {
     padding: 1.25rem;
     border-top: 3px solid #c8a86b;
     background-color: #eaf2f8;
@@ -174,27 +174,93 @@ main {
 
 .discover-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
     gap: 1rem;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+        "intramuros"
+        "rizal"
+        "escolta"
+        "ugbo"
+        "ermita"
+        "paco"
+        "sampaloc"
+        "cafe";
 }
 
-.discover-grid > article {
+.place-intramuros {
+    grid-area: intramuros;
+}
+
+.place-rizal-park {
+    grid-area: rizal;
+}
+
+.place-escolta {
+    grid-area: escolta;
+}
+
+.place-ugbo-street {
+    grid-area: ugbo;
+}
+
+.place-ermita {
+    grid-area: ermita;
+}
+
+.place-paco {
+    grid-area: paco;
+}
+
+.place-sampaloc {
+    grid-area: sampaloc;
+}
+
+.place-escolta-cafe {
+    grid-area: cafe;
+}
+
+.discover-grid>article {
     padding: 1.25rem;
     border-top: 3px solid #c8a86b;
     background-color: #eaf2f8;
     line-height: 1.5;
+    overflow-wrap: anywhere;
 }
 
-.discover-grid h3 {
+.discover-grid h2 {
     margin-top: 0;
     color: #16324f;
+}
+
+.discover-grid figure {
+    margin: 0 0 0.75rem;
 }
 
 .discover-grid img {
     display: block;
     width: 100%;
-    aspect-ratio: 16 / 9;
+    aspect-ratio: 3 / 2;
     object-fit: cover;
-    margin-bottom: 0.75rem;
 }
 
+@media (min-width: 641px) {
+    .discover-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-areas:
+            "intramuros intramuros"
+            "rizal escolta"
+            "ugbo ermita"
+            "paco sampaloc"
+            "cafe cafe";
+    }
+}
+
+@media (min-width: 1025px) {
+    .discover-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        grid-template-areas:
+            "intramuros intramuros rizal"
+            "escolta ugbo ermita"
+            "paco sampaloc cafe";
+    }
+}

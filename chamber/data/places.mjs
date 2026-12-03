@@ -33,7 +33,7 @@ export const places = [
     },
     {
         "id": "ermita",
-        "name": "Ermita",
+        "name": "Ermita Workplace",
         "address": "Ermita, Manila",
         "image": "images/ermita.webp",
         "alt": "View of Ermita in Manila",

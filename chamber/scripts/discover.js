@@ -22,6 +22,16 @@ for (const place of places) {
     const description = document.createElement("p");
     description.textContent = place.description;
 
-    card.append(title, figure, address, description);
+    const learnMore = document.createElement("button");
+    learnMore.type = "button";
+    learnMore.textContent = "Learn More";
+    learnMore.setAttribute("aria-label", `Learn more about ${place.name} on Google Maps`);
+
+    learnMore.addEventListener("click", () => {
+        const query = encodeURIComponent(`${place.name}, ${place.address}`);
+        window.location.assign(`https://www.google.com/maps/search/?api=1&query=${query}`);
+    });
+
+    card.append(title, figure, address, description, learnMore);
     grid.append(card);
 }

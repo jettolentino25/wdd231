@@ -22,5 +22,13 @@ export const places = [
         "image": "images/escolta.webp",
         "alt": "Historic storefronts and the white-domed Regina Building on Escolta Street",
         "description": "Explore a historic commercial street and look up to see the architecture above its storefronts."
+       },
+    {
+        "id": "ugbo-street",
+        "name": "Ugbo Street",
+        "address": "Ugbo Street, Tondo, Manila",
+        "image": "images/ugbo.webp",
+        "alt": "Ugbo Street in Tondo, Manila",
+        "description": "Explore the street food stalls along Ugbo Street in Tondo."
     }
 ];

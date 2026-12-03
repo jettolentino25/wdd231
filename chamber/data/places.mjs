@@ -46,5 +46,14 @@ export const places = [
         "image": "images/paco-community-arts.webp",
         "alt": "View of Paco, Manila",
         "description": "Explore Paco, a Manila neighborhood where visitors can spend time at Paco Park."
+    },
+    {
+        "id": "sampaloc",
+        "name": "Sampaloc",
+        "address": "Sampaloc, Manila",
+        "image": "images/sampaloc-bike-works.webp",
+        "alt": "A person holding a blue bicycle outside a bike shop",
+        "description": "Explore Sampaloc and its neighborhood shops, including local bicycle shops."
     }
 ];
+

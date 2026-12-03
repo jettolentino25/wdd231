@@ -59,7 +59,7 @@ export const places = [
         "id": "escolta-cafe",
         "name": "Escolta Café",
         "address": "Unit G3A, Burke Building, Escolta corner Burke Street, Binondo, Manila 1006",
-        "image": "images/escolta.webp",
+        "image": "images/escolta-cafe.webp",
         "alt": "Café interior with tables and chairs",
         "description": "Stop for coffee and pastries while exploring Escolta Street."
     }

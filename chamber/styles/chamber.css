@@ -265,3 +265,9 @@ main {
             "ermita paco sampaloc cafe";
     }
 }
+
+@media (min-width: 641px) and (hover: hover) and (pointer: fine) {
+    .discover-grid img:hover {
+        filter: brightness(0.9);
+    }
+}

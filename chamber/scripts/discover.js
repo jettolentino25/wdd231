@@ -17,7 +17,7 @@ if (!lastVisit) {
     visitMessage.textContent = `You last visited ${daysSinceVisit} ${dayLabel} ago.`;
 }
 
-grid.closest("section").before(visitMessage);
+grid.closest("section").after(visitMessage);
 localStorage.setItem("discoverLastVisit", String(now));
 
 for (const place of places) {

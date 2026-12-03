@@ -43,7 +43,7 @@ export const places = [
         "id": "paco",
         "name": "Paco",
         "address": "Paco, Manila",
-        "image": "images/paco.webp",
+        "image": "images/paco-community-arts.webp",
         "alt": "View of Paco, Manila",
         "description": "Explore Paco, a Manila neighborhood where visitors can spend time at Paco Park."
     }

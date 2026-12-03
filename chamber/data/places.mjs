@@ -1,0 +1,26 @@
+export const places = [
+    {
+        "id": "intramuros",
+        "name": "Intramuros",
+        "address": "Intramuros, Manila",
+        "image": "images/intramuros.webp",
+        "alt": "Manila Cathedral and its bell tower in Intramuros",
+        "description": "Walk through the walled district and explore its historic streets and stone gates."
+    },
+        {
+        "id": "rizal-park",
+        "name": "Rizal Park",
+        "address": "Rizal Park, Ermita, Manila",
+        "image": "images/rizal.webp",
+        "alt": "Rizal Monument beside the Philippine flag at sunset",
+        "description": "Visit the Rizal Monument and take a walk through the park’s open grounds."
+    },
+        {
+        "id": "escolta",
+        "name": "Escolta Street",
+        "address": "Escolta Street, Binondo, Manila",
+        "image": "images/escolta.webp",
+        "alt": "Historic storefronts and the white-domed Regina Building on Escolta Street",
+        "description": "Explore a historic commercial street and look up to see the architecture above its storefronts."
+    }
+];

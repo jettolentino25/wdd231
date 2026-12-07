@@ -105,3 +105,39 @@ h2 {
     text-transform: uppercase;
     letter-spacing: 0.15em;
 }
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.brand {
+    color: inherit;
+    font-weight: 700;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+#main-nav {
+    flex-basis: 100%;
+}
+
+#main-nav .request-link {
+    display: inline-block;
+    padding: 0.5rem 0.85rem;
+    border-radius: 0.5rem;
+    background-color: #10263a;
+    color: #faf7ee;
+    text-decoration: none;
+}
+
+@media (min-width: 640px) {
+    #main-nav {
+        flex-basis: auto;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+}

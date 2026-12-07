@@ -80,15 +80,16 @@ h2 {
     list-style: none;
 }
 
-.lesson-grid li {
-    border: 1px solid #b28a4a;
-}
-
 .lesson-grid img {
     display: block;
     width: 100%;
+    height: auto;
     aspect-ratio: 3 / 2;
     object-fit: cover;
+}
+
+.lesson-grid li {
+    border: 1px solid #b28a4a;
 }
 
 .lesson-grid h3 {

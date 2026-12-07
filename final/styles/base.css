@@ -24,3 +24,32 @@ h2 {
     font-weight: 300;
     text-transform: uppercase;
 }
+
+#main-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+#main-nav[hidden] {
+    display: none;
+}
+
+#main-nav a {
+    color: inherit;
+}
+
+@media (min-width: 640px) {
+    #menu-button {
+        display: none;
+    }
+
+    #main-nav[hidden] {
+        display: flex;
+    }
+
+    #main-nav {
+        flex-direction: row;
+        gap: 1.25rem;
+    }
+}

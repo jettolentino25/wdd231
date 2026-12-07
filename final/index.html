@@ -7,12 +7,15 @@
     <title>Keystone Conservatory | Online Music Lessons</title>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;700&amp;display=swap">
     <link rel="stylesheet" href="styles/base.css">
-</head>
+    <script type="module" src="scripts/navigation.js"></script>
 
 <body>
     <header>
         <p>Keystone Conservatory</p>
-        <nav aria-label="Main navigation">
+        <button type="button" id="menu-button" aria-controls="main-nav" aria-expanded="false" hidden>
+            Menu
+        </button>
+        <nav id="main-nav" aria-label="Main navigation">
             <a href="#lessons">Lessons</a>
             <a href="teachers.html">Teachers</a>
             <a href="about.html">Our Story</a>

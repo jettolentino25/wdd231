@@ -1,0 +1,26 @@
+body {
+    margin: 0;
+    background-color: #faf7ee;
+    color: #10263a;
+    font-family: Raleway, sans-serif;
+    line-height: 1.6;
+}
+
+header,
+main,
+footer {
+    padding: 1rem;
+}
+
+header {
+    border-bottom: 2px solid #b28a4a;
+}
+
+h1 {
+    font-weight: 700;
+}
+
+h2 {
+    font-weight: 300;
+    text-transform: uppercase;
+}

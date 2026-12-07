@@ -96,3 +96,12 @@ h2 {
     margin: 0;
     padding: 0.75rem;
 }
+.top-banner {
+    margin: 0;
+    padding: 0.5rem 1rem;
+    background-color: #10263a;
+    color: #faf7ee;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+}

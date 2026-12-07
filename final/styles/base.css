@@ -53,3 +53,21 @@ h2 {
         gap: 1.25rem;
     }
 }
+
+.hero {
+    display: grid;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.hero img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+@media (min-width: 640px) {
+    .hero {
+        grid-template-columns: 1fr 1fr;
+    }
+}

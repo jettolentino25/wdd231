@@ -10,7 +10,20 @@
         "rate": 648,
         "startTimes": [
             "2026-12-12T10:00:00-03:00"
-        ]
+        ],
+        "education": "BYU-Idaho, B.M. Music Performance, Piano — Class of 2018",
+        "awards": [
+            "BYU-Idaho Keyboard Division Outstanding Performer (2017)",
+            "2nd Place, Idaho State MTNA Competition (2018)",
+            "Talent Scholarship, four consecutive years"
+        ],
+        "performances": [
+            "Senior Piano Recital, Snow Recital Hall (2018)",
+            "soloist with the BYU-Idaho Symphony Orchestra performing Grieg's Piano Concerto",
+            "guest recitalist at the Festival Internacional de Música de Belo Horizonte (2021)",
+            "featured in São Paulo's \"Música no Museu\" series"
+        ],
+        "teaching": "Studio in Belo Horizonte, specializing in returning adult beginners"
     },
     {
         "instrument": "Flute",
@@ -23,7 +36,20 @@
         "rate": 648,
         "startTimes": [
             "2026-12-12T11:00:00+01:00"
-        ]
+        ],
+        "education": "BYU-Idaho, B.M. Music Performance, Flute — Class of 2016",
+        "awards": [
+            "BYU-Idaho Concerto Competition Winner (2016)",
+            "Idaho Falls Symphony Young Artist Award",
+            "Outstanding Woodwind Graduate"
+        ],
+        "performances": [
+            "Soloist with the BYU-Idaho Symphony Orchestra (Ibert Flute Concerto)",
+            "principal flute, Idaho Falls Symphony (2015–2016)",
+            "recital series at Église Saint-Séverin, Paris (2019)",
+            "chamber tour through Lyon and Bordeaux"
+        ],
+        "teaching": "Conservatory-trained tone and breathwork specialist; now based in Lyon"
     },
     {
         "instrument": "Piano",
@@ -36,7 +62,20 @@
         "rate": 648,
         "startTimes": [
             "2026-12-13T11:00:00+01:00"
-        ]
+        ],
+        "education": "BYU-Idaho, B.M. Music Performance, Piano — Class of 2014",
+        "awards": [
+            "BYU-Idaho Honors Recital selection (2013, 2014)",
+            "1st Place, Idaho Regional Chopin Competition",
+            "Music Department Service Award"
+        ],
+        "performances": [
+            "Two solo recitals in the Kirkham Auditorium",
+            "masterclass performances under visiting artists from the Milan Conservatory",
+            "\"Serate Musicali\" recital series in Bologna (2017–2022)",
+            "chamber collaborations with the Bologna String Quartet"
+        ],
+        "teaching": "Classical repertoire specialist, voicing and interpretation focus"
     },
     {
         "instrument": "Piano",
@@ -49,7 +88,20 @@
         "rate": 648,
         "startTimes": [
             "2026-12-12T14:00:00+09:00"
-        ]
+        ],
+        "education": "BYU-Idaho, B.M. Music Performance, Piano — Class of 2019",
+        "awards": [
+            "BYU-Idaho Sight-Reading Excellence Award",
+            "3rd Place, Northwest Piano Competition (2019)",
+            "International Student Music Scholarship"
+        ],
+        "performances": [
+            "Senior recital featuring Bach's Goldberg Variations selections",
+            "collaborative pianist for the BYU-Idaho Choral Department",
+            "recitals in Yokohama and Sendai (2020–2023)",
+            "accompanist for the Tohoku Youth Choir"
+        ],
+        "teaching": "Short-form sight-reading drills; recital preparation coaching"
     },
     {
         "instrument": "Violin",
@@ -62,7 +114,20 @@
         "rate": 648,
         "startTimes": [
             "2026-12-13T14:00:00+09:00"
-        ]
+        ],
+        "education": "BYU-Idaho, B.M. Music Performance, Violin — Class of 2017",
+        "awards": [
+            "BYU-Idaho String Division Outstanding Performer",
+            "Concerto Competition Finalist (2017)",
+            "Idaho Falls Symphony Scholarship"
+        ],
+        "performances": [
+            "Soloist, Mendelssohn Violin Concerto with the BYU-Idaho Symphony",
+            "concertmaster, BYU-Idaho Chamber Orchestra (2016–2017)",
+            "Seoul Arts Center recital (2019)",
+            "principal second violin, Bucheon Philharmonic (2021–2023)"
+        ],
+        "teaching": "Bow control, intonation, and phrasing through short études"
     },
     {
         "instrument": "Piano",
@@ -75,7 +140,20 @@
         "rate": 648,
         "startTimes": [
             "2026-12-12T10:00:00+08:00"
-        ]
+        ],
+        "education": "BYU-Idaho, B.M. Music Performance, Piano — Class of 2015",
+        "awards": [
+            "BYU-Idaho Talent Scholarship (2011–2015)",
+            "Outstanding Collaborative Pianist Award",
+            "finalist, Utah State Piano Competition"
+        ],
+        "performances": [
+            "Senior recital, Snow Recital Hall",
+            "staff accompanist for the BYU-Idaho Vocal Department",
+            "recitals at the Cultural Center of the Philippines (2018)",
+            "church and community concert series across Metro Manila"
+        ],
+        "teaching": "Practice-habit coaching; melody-and-accompaniment fluency for adult learners"
     },
     {
         "instrument": "Classical Guitar",
@@ -88,7 +166,20 @@
         "rate": 648,
         "startTimes": [
             "2026-12-13T12:00:00+01:00"
-        ]
+        ],
+        "education": "BYU-Idaho, B.M. Music Performance, Guitar — Class of 2016",
+        "awards": [
+            "BYU-Idaho Guitar Division Award",
+            "1st Place, Idaho Classical Guitar Competition (2016)",
+            "Study Abroad Performance Grant"
+        ],
+        "performances": [
+            "Solo guitar recital, Kirkham Auditorium",
+            "masterclass with visiting Spanish guitar faculty",
+            "\"Noches de Guitarra\" series in Valencia (2018–2022)",
+            "chamber performances with the Valencia Guitar Ensemble"
+        ],
+        "teaching": "Posture, fingerstyle technique, and solo repertoire"
     },
     {
         "instrument": "Drums",
@@ -101,7 +192,20 @@
         "rate": 648,
         "startTimes": [
             "2026-12-12T13:00:00-05:00"
-        ]
+        ],
+        "education": "BYU-Idaho, B.M. Music Performance, Percussion — Class of 2013",
+        "awards": [
+            "BYU-Idaho Percussion Achievement Award",
+            "Outstanding Ensemble Member, Jazz Band",
+            "DownBeat Student Music Award — Outstanding Performance (2012)"
+        ],
+        "performances": [
+            "Drum set chair, BYU-Idaho Jazz Band and Commercial Music Ensemble",
+            "percussion section, Idaho Falls Symphony",
+            "session work in Boise and Salt Lake City",
+            "touring drummer with regional jazz trio (2014–2019)"
+        ],
+        "teaching": "Time, coordination, and groove through play-alongs"
     },
     {
         "instrument": "Voice",
@@ -114,7 +218,20 @@
         "rate": 648,
         "startTimes": [
             "2026-12-13T13:00:00-05:00"
-        ]
+        ],
+        "education": "BYU-Idaho, B.M. Music Performance, Vocal — Class of 2018",
+        "awards": [
+            "BYU-Idaho Vocal Division Outstanding Performer",
+            "NATS Regional Finalist (2017)",
+            "Music Department Scholarship"
+        ],
+        "performances": [
+            "Senior voice recital",
+            "soprano soloist in Handel's Messiah with the BYU-Idaho Symphony",
+            "opera workshop roles in Die Fledermaus and The Magic Flute",
+            "recital appearances in Portland and Seattle (2020–2023)"
+        ],
+        "teaching": "Breath control, diction, and musical storytelling"
     },
     {
         "teacher": "Mika Sato",
@@ -126,7 +243,21 @@
         "rate": 648,
         "startTimes": [
             "2026-12-16T21:00:00Z"
-        ]
+        ],
+        "country": "Japan",
+        "education": "BYU-Idaho, B.M. Music Performance, Flute — Class of 2020",
+        "awards": [
+            "BYU-Idaho Woodwind Division Award",
+            "Concerto Competition Finalist (2019)",
+            "International Student Achievement Scholarship"
+        ],
+        "performances": [
+            "Senior flute recital",
+            "principal flute, BYU-Idaho Chamber Winds",
+            "recitals in Sapporo and Tokyo (2021–2024)",
+            "section flute, Sapporo Community Orchestra"
+        ],
+        "teaching": "Tone and breath support through short études"
     },
     {
         "teacher": "Nina Reyes",
@@ -138,7 +269,21 @@
         "rate": 648,
         "startTimes": [
             "2026-12-17T16:00:00Z"
-        ]
+        ],
+        "country": "Philippines",
+        "education": "BYU-Idaho, B.M. Music Performance, Piano — Class of 2019",
+        "awards": [
+            "BYU-Idaho Honors Recital selection (2019)",
+            "Collaborative Piano Award",
+            "Talent Scholarship"
+        ],
+        "performances": [
+            "Senior piano recital",
+            "staff accompanist for voice and string juries",
+            "recital series at the Abelardo Hall, UP Diliman (2021)",
+            "community concert tours in Cebu and Davao"
+        ],
+        "teaching": "Connecting technique to expression through short classical pieces"
     },
     {
         "teacher": "Oliver Grant",
@@ -150,7 +295,21 @@
         "rate": 648,
         "startTimes": [
             "2026-12-18T16:00:00Z"
-        ]
+        ],
+        "country": "United States",
+        "education": "BYU-Idaho, B.M. Music Performance, Piano — Class of 2012",
+        "awards": [
+            "BYU-Idaho Keyboard Division Award",
+            "Outstanding Graduate in Music",
+            "Idaho Falls Symphony Young Artist Finalist"
+        ],
+        "performances": [
+            "Two solo recitals in Snow Recital Hall",
+            "soloist with the BYU-Idaho Symphony",
+            "staff pianist, Idaho Falls Symphony (2012–2016)",
+            "adult-learner recital series in Boise"
+        ],
+        "teaching": "Adult beginners — notation reading, hand coordination, routine building"
     },
     {
         "teacher": "Emi Tanaka",
@@ -162,7 +321,21 @@
         "rate": 648,
         "startTimes": [
             "2026-12-16T09:00:00Z"
-        ]
+        ],
+        "country": "Japan",
+        "education": "BYU-Idaho, B.M. Music Performance, Piano — Class of 2017",
+        "awards": [
+            "BYU-Idaho Honors Recital selection (2016, 2017)",
+            "2nd Place, Northwest Piano Competition",
+            "Collaborative Pianist Award"
+        ],
+        "performances": [
+            "Senior recital featuring Chopin and Debussy",
+            "accompanist for the BYU-Idaho Opera Workshop",
+            "recitals in Osaka and Kyoto (2019–2023)",
+            "piano faculty, Kyoto Community Music School"
+        ],
+        "teaching": "Phrasing, pedaling, and performance preparation"
     },
     {
         "teacher": "Clara Lim",
@@ -174,7 +347,21 @@
         "rate": 648,
         "startTimes": [
             "2026-12-17T10:00:00Z"
-        ]
+        ],
+        "country": "United States",
+        "education": "BYU-Idaho, B.M. Music Performance, Violin — Class of 2020",
+        "awards": [
+            "BYU-Idaho String Division Award",
+            "Concerto Competition Finalist (2020)",
+            "Chamber Music Excellence Award"
+        ],
+        "performances": [
+            "Senior violin recital",
+            "assistant concertmaster, BYU-Idaho Symphony",
+            "chamber tours through Utah and Idaho",
+            "section violin, Boise Philharmonic (2021–2023)"
+        ],
+        "teaching": "Intonation and bow control through scales, studies, and solo pieces"
     },
     {
         "teacher": "Adrian Costa",
@@ -186,6 +373,20 @@
         "rate": 648,
         "startTimes": [
             "2026-12-15T10:00:00Z"
-        ]
+        ],
+        "country": "Brazil",
+        "education": "BYU-Idaho, B.M. Music Performance, Piano — Class of 2015",
+        "awards": [
+            "BYU-Idaho Talent Scholarship",
+            "Outstanding Ensemble Pianist",
+            "3rd Place, Idaho Regional Piano Competition"
+        ],
+        "performances": [
+            "Senior piano recital",
+            "keyboardist for the BYU-Idaho Commercial Music Ensemble",
+            "worship and session work in Recife and Rio de Janeiro (2017–2023)",
+            "church music director"
+        ],
+        "teaching": "Chords, accompaniment, and steady rhythm alongside keyboard fundamentals"
     }
 ]

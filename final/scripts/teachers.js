@@ -18,11 +18,18 @@ const priceFormat = new Intl.NumberFormat("en-US", {
 
 function createLessonCard(lesson) {
     const card = document.createElement("article");
+    card.className = "teacher-card";
     card.dataset.instrument = lesson.instrument;
 
     const title = document.createElement("h3");
     title.textContent = `${lesson.teacher} — ${lesson.instrument}`;
     card.append(title);
+
+    const profileButton = document.createElement("button");
+    profileButton.type = "button";
+    profileButton.className = "teacher-profile-button";
+    profileButton.setAttribute("aria-haspopup", "dialog");
+    profileButton.setAttribute("aria-label", `View full profile for ${lesson.teacher}`);
 
     if (lesson.image) {
         const photo = document.createElement("img");
@@ -31,19 +38,18 @@ function createLessonCard(lesson) {
         photo.width = lesson.imageWidth;
         photo.height = lesson.imageHeight;
         photo.loading = "lazy";
-        card.append(photo);
+        profileButton.append(photo);
     }
+
+    const buttonText = document.createElement("span");
+    buttonText.textContent = "View full profile";
+    profileButton.append(buttonText);
+    card.append(profileButton);
 
     if (lesson.country) {
         const country = document.createElement("p");
         country.textContent = `Based in ${lesson.country}`;
         card.append(country);
-    }
-
-    if (lesson.bio) {
-        const bio = document.createElement("p");
-        bio.textContent = lesson.bio;
-        card.append(bio);
     }
 
     const time = document.createElement("p");
@@ -55,13 +61,78 @@ function createLessonCard(lesson) {
     rate.textContent = `${packagePrice} for 12 weekly, one-hour, one-on-one lessons`;
 
     card.append(time, rate);
+
+    const profile = createTeacherProfile(lesson, title.textContent);
+    card.append(profile);
+
+    profileButton.addEventListener("click", () => {
+        profile.showModal();
+    });
+
     return card;
+}
+
+function createTeacherProfile(lesson, title) {
+    const profile = document.createElement("dialog");
+    profile.className = "teacher-profile-dialog";
+    profile.setAttribute("aria-label", `Full profile for ${lesson.teacher}`);
+
+    const profileTitle = document.createElement("h2");
+    profileTitle.textContent = title;
+    profile.append(profileTitle);
+
+    const paragraphs = [
+        lesson.country && `Based in ${lesson.country}`,
+        lesson.bio,
+        lesson.education && `Education: ${lesson.education}`,
+        lesson.teaching && `Teaching focus: ${lesson.teaching}`
+    ];
+
+    for (const text of paragraphs) {
+        if (text) {
+            const paragraph = document.createElement("p");
+            paragraph.textContent = text;
+            profile.append(paragraph);
+        }
+    }
+
+    for (const [label, entries] of [
+        ["Awards", lesson.awards],
+        ["Performances", lesson.performances]
+    ]) {
+        if (Array.isArray(entries) && entries.length > 0) {
+            const heading = document.createElement("h3");
+            heading.textContent = label;
+
+            const list = document.createElement("ul");
+
+            for (const entry of entries) {
+                const item = document.createElement("li");
+                item.textContent = entry;
+                list.append(item);
+            }
+
+            profile.append(heading, list);
+        }
+    }
+
+    const closeForm = document.createElement("form");
+    closeForm.method = "dialog";
+
+    const closeButton = document.createElement("button");
+    closeButton.type = "submit";
+    closeButton.textContent = "Close";
+    closeButton.autofocus = true;
+    closeForm.append(closeButton);
+
+    profile.append(closeForm);
+    return profile;
 }
 
 function filterLessons() {
     const selectedInstrument = instrumentFilter.value;
 
-    offerings.querySelectorAll("article").forEach((card) => {
+    offerings.querySelectorAll(".teacher-card").forEach((card) => {
         card.hidden = selectedInstrument !== "" &&
             card.dataset.instrument !== selectedInstrument;
     });

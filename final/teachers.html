@@ -34,9 +34,31 @@
         <h1>Teachers and Lesson Availability</h1>
         <p>Explore our teachers, compare rates, and find a lesson time that works for you.</p>
 
+        <button type="button" id="open-package-details">Package Details</button>
+
+        <dialog id="package-details" aria-labelledby="package-title">
+            <h2 id="package-title">Lesson Package</h2>
+            <p>USD 648 for 12 live, one-on-one online lessons.</p>
+            <p>Each lesson lasts one hour and takes place once a week.</p>
+            <form method="dialog">
+                <button type="submit" autofocus>Close</button>
+            </form>
+        </dialog>
+
         <section aria-labelledby="offerings-heading">
             <h2 id="offerings-heading">Available Lessons</h2>
-            <p>The teacher names, biographies, and lesson times are fictional examples for this course project.</p>
+
+            <label for="instrument-filter">Filter by instrument</label>
+            <select id="instrument-filter">
+                <option value="">All instruments</option>
+                <option value="Piano">Piano</option>
+                <option value="Violin">Violin</option>
+                <option value="Classical Guitar">Classical Guitar</option>
+                <option value="Flute">Flute</option>
+                <option value="Voice">Voice</option>
+                <option value="Drums">Drums</option>
+            </select>
+
             <div id="lesson-offerings"></div>
         </section>
     </main>

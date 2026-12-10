@@ -14,6 +14,7 @@ const priceFormat = new Intl.NumberFormat("en-US", {
 
 function createLessonCard(lesson) {
     const card = document.createElement("article");
+    card.dataset.instrument = lesson.instrument;
 
     const title = document.createElement("h3");
     title.textContent = `${lesson.teacher} — ${lesson.instrument}`;
@@ -74,6 +75,7 @@ async function loadLessons() {
         }
 
         offerings.replaceChildren(...cards);
+        filterLessons();
     } catch (error) {
         offerings.textContent = "Lessons could not be loaded. Please try again later.";
         console.error(error);
@@ -85,6 +87,27 @@ const packageDialog = document.querySelector("#package-details");
 
 packageButton.addEventListener("click", () => {
     packageDialog.showModal();
+});
+
+const instrumentFilter = document.querySelector("#instrument-filter");
+const storageKey = "keystone-preferred-instrument";
+
+const savedInstrument = localStorage.getItem(storageKey);
+if (Array.from(instrumentFilter.options).some((option) => option.value === savedInstrument)) {
+    instrumentFilter.value = savedInstrument;
+}
+
+function filterLessons() {
+    const selectedInstrument = instrumentFilter.value;
+
+    offerings.querySelectorAll("article").forEach((card) => {
+        card.hidden = selectedInstrument !== "" && card.dataset.instrument !== selectedInstrument;
+    });
+}
+
+instrumentFilter.addEventListener("change", () => {
+    filterLessons();
+    localStorage.setItem(storageKey, instrumentFilter.value);
 });
 
 loadLessons();

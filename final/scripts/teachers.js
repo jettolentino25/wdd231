@@ -8,7 +8,7 @@ const dateFormat = new Intl.DateTimeFormat(undefined, {
 
 const priceFormat = new Intl.NumberFormat(undefined, {
     style: "currency",
-    currency: "PHP"
+    currency: "USD"
 });
 
 async function loadLessons() {

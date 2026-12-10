@@ -224,3 +224,30 @@ h2 {
         grid-template-columns: repeat(3, minmax(0, 1fr));
     }
 }
+
+.story-page {
+    max-width: 72rem;
+    margin-inline: auto;
+}
+
+.story-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+    align-items: start;
+}
+
+.story-copy > :first-child {
+    margin-top: 0;
+}
+
+.story-layout .story-portrait {
+    margin: 0;
+}
+
+@media (min-width: 800px) {
+    .story-layout {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+        gap: 2rem;
+    }
+}

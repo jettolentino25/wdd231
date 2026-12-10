@@ -62,7 +62,11 @@ async function loadLessons() {
         }
 
         const lessons = await response.json();
-        const cards = lessons.map(createLessonCard);
+        const cards = lessons.flatMap((lesson) =>
+            lesson.startTimes.map((startsAt) =>
+                createLessonCard({ ...lesson, startsAt })
+            )
+        );
 
         if (cards.length === 0) {
             offerings.textContent = "No lesson openings are available right now.";

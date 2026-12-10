@@ -1,38 +1,191 @@
 [
     {
         "instrument": "Piano",
-        "teacher": "Maya Reyes",
-        "startsAt": "2026-12-12T10:00:00+08:00",
-        "rate": 648
-    },
-    {
-        "instrument": "Violin",
-        "teacher": "Sofia Cruz",
-        "startsAt": "2026-12-12T13:00:00+08:00",
-        "rate": 648
-    },
-    {
-        "instrument": "Classical Guitar",
-        "teacher": "Daniel Santos",
-        "startsAt": "2026-12-12T15:00:00+08:00",
-        "rate": 648
+        "teacher": "Camila Duarte",
+        "country": "Brazil",
+        "bio": "Works with beginners and returning pianists on rhythm, reading, and expressive phrasing.",
+        "image": "images/brazil-piano-female-bw.webp",
+        "imageWidth": 480,
+        "imageHeight": 640,
+        "rate": 648,
+        "startTimes": [
+            "2026-12-12T10:00:00-03:00"
+        ]
     },
     {
         "instrument": "Flute",
-        "teacher": "Elena Garcia",
-        "startsAt": "2026-12-13T10:00:00+08:00",
-        "rate": 648
+        "teacher": "Claire Moreau",
+        "country": "France",
+        "bio": "Helps students develop a steady tone, comfortable breathing, and clear articulation.",
+        "image": "images/france-flute-female-bw.webp",
+        "imageWidth": 640,
+        "imageHeight": 426,
+        "rate": 648,
+        "startTimes": [
+            "2026-12-12T11:00:00+01:00"
+        ]
     },
     {
-        "instrument": "Voice",
-        "teacher": "Isabel Mendoza",
-        "startsAt": "2026-12-13T13:00:00+08:00",
-        "rate": 648
+        "instrument": "Piano",
+        "teacher": "Luca Bellini",
+        "country": "Italy",
+        "bio": "Guides intermediate pianists through classical repertoire, focusing on voicing and interpretation.",
+        "image": "images/italy-piano-male-bw.webp",
+        "imageWidth": 640,
+        "imageHeight": 640,
+        "rate": 648,
+        "startTimes": [
+            "2026-12-13T11:00:00+01:00"
+        ]
+    },
+    {
+        "instrument": "Piano",
+        "teacher": "Aiko Fujimori",
+        "country": "Japan",
+        "bio": "Uses short, focused exercises to build sight-reading skills and confident recital performances.",
+        "image": "images/japan-piano-female-bw.webp",
+        "imageWidth": 399,
+        "imageHeight": 501,
+        "rate": 648,
+        "startTimes": [
+            "2026-12-12T14:00:00+09:00"
+        ]
+    },
+    {
+        "instrument": "Violin",
+        "teacher": "Seo-yun Han",
+        "country": "South Korea",
+        "bio": "Teaches bow control, intonation, and musical phrasing through short studies and recital pieces.",
+        "image": "images/korea-violin-female-bw.webp",
+        "imageWidth": 640,
+        "imageHeight": 640,
+        "rate": 648,
+        "startTimes": [
+            "2026-12-13T14:00:00+09:00"
+        ]
+    },
+    {
+        "instrument": "Piano",
+        "teacher": "Rafael Villanueva",
+        "country": "Philippines",
+        "bio": "Helps students build productive practice habits and play melodies and accompaniments with confidence.",
+        "image": "images/philippines-piano-male-bw.webp",
+        "imageWidth": 640,
+        "imageHeight": 640,
+        "rate": 648,
+        "startTimes": [
+            "2026-12-12T10:00:00+08:00"
+        ]
+    },
+    {
+        "instrument": "Classical Guitar",
+        "teacher": "Mateo Serrano",
+        "country": "Spain",
+        "bio": "Teaches classical guitar posture, fingerstyle technique, and phrasing through solo repertoire.",
+        "image": "images/spain-guitar-male-bw.webp",
+        "imageWidth": 427,
+        "imageHeight": 640,
+        "rate": 648,
+        "startTimes": [
+            "2026-12-13T12:00:00+01:00"
+        ]
     },
     {
         "instrument": "Drums",
-        "teacher": "Gabriel Flores",
-        "startsAt": "2026-12-13T15:00:00+08:00",
-        "rate": 648
+        "teacher": "Evan Brooks",
+        "country": "United States",
+        "bio": "Builds steady time, coordination, and groove through drum-set exercises and play-along tracks.",
+        "image": "images/us-drum-male-bw.webp",
+        "imageWidth": 335,
+        "imageHeight": 597,
+        "rate": 648,
+        "startTimes": [
+            "2026-12-12T13:00:00-05:00"
+        ]
+    },
+    {
+        "instrument": "Voice",
+        "teacher": "Simone Carter",
+        "country": "United States",
+        "bio": "Helps singers develop breath control, clear diction, and confident musical storytelling.",
+        "image": "images/us-voice-female-bw.webp",
+        "imageWidth": 292,
+        "imageHeight": 640,
+        "rate": 648,
+        "startTimes": [
+            "2026-12-13T13:00:00-05:00"
+        ]
+    },
+    {
+        "teacher": "Mika Sato",
+        "instrument": "Flute",
+        "bio": "Builds a clear tone and steady breath support through short studies.",
+        "image": "images/flute-teacher-02-bw.webp",
+        "imageWidth": 428,
+        "imageHeight": 640,
+        "rate": 648,
+        "startTimes": [
+            "2026-12-16T21:00:00Z"
+        ]
+    },
+    {
+        "teacher": "Nina Reyes",
+        "instrument": "Piano",
+        "bio": "Helps students connect technique and expression through short classical pieces.",
+        "image": "images/piano-teacher-05-bw.webp",
+        "imageWidth": 534,
+        "imageHeight": 640,
+        "rate": 648,
+        "startTimes": [
+            "2026-12-17T16:00:00Z"
+        ]
+    },
+    {
+        "teacher": "Oliver Grant",
+        "instrument": "Piano",
+        "bio": "Works with adults on reading music, coordinating both hands, and building a practice routine.",
+        "image": "images/piano-teacher-06-bw.webp",
+        "imageWidth": 447,
+        "imageHeight": 447,
+        "rate": 648,
+        "startTimes": [
+            "2026-12-18T16:00:00Z"
+        ]
+    },
+    {
+        "teacher": "Emi Tanaka",
+        "instrument": "Piano",
+        "bio": "Guides students through phrasing, pedaling, and preparing pieces for performance.",
+        "image": "images/piano-teacher-07-bw.webp",
+        "imageWidth": 480,
+        "imageHeight": 640,
+        "rate": 648,
+        "startTimes": [
+            "2026-12-16T09:00:00Z"
+        ]
+    },
+    {
+        "teacher": "Clara Lim",
+        "instrument": "Violin",
+        "bio": "Develops intonation and bow control through scales, studies, and solo pieces.",
+        "image": "images/violin-teacher-02-bw.webp",
+        "imageWidth": 427,
+        "imageHeight": 640,
+        "rate": 648,
+        "startTimes": [
+            "2026-12-17T10:00:00Z"
+        ]
+    },
+    {
+        "teacher": "Adrian Costa",
+        "instrument": "Piano",
+        "bio": "Teaches chords, accompaniment, and steady rhythm alongside keyboard fundamentals.",
+        "image": "images/piano-teacher-08-bw.webp",
+        "imageWidth": 600,
+        "imageHeight": 600,
+        "rate": 648,
+        "startTimes": [
+            "2026-12-15T10:00:00Z"
+        ]
     }
 ]

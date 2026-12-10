@@ -251,3 +251,55 @@ h2 {
         gap: 2rem;
     }
 }
+.request-page {
+    max-width: 72rem;
+    margin-inline: auto;
+}
+
+.request-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+    align-items: start;
+}
+
+.request-layout > section {
+    padding: 1rem;
+    border: 1px solid #b28a4a;
+}
+
+.request-layout h2 {
+    margin-top: 0;
+}
+
+.request-form label {
+    display: block;
+    margin-bottom: 0.25rem;
+    font-weight: 700;
+}
+
+.request-form input,
+.request-form select,
+.request-form textarea {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 0.5rem;
+    font: inherit;
+}
+
+.request-form button {
+    padding: 0.5rem 0.85rem;
+    border: 1px solid #10263a;
+    border-radius: 0.5rem;
+    background-color: #10263a;
+    color: #faf7ee;
+    font: inherit;
+    cursor: pointer;
+}
+
+@media (min-width: 800px) {
+    .request-layout {
+        grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+        gap: 2rem;
+    }
+}

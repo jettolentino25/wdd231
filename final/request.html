@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Request a Lesson | Keystone Conservatory</title>
+    <meta name="description"
+        content="Choose an instrument or voice and tell Keystone Conservatory what you want to learn in your online music lessons.">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;700&amp;display=swap">
+    <link rel="stylesheet" href="styles/base.css">
+    <script type="module" src="scripts/navigation.js"></script>
+</head>
+<body>
+    <p class="top-banner">Live Online Music Lessons</p>
+
+    <header>
+        <a class="brand" href="index.html">
+            <img src="images/logo.png" alt="Keystone Conservatory home"
+                width="650" height="217">
+        </a>
+        <button type="button" id="menu-button" aria-controls="main-nav"
+            aria-expanded="false" hidden>
+            Menu
+        </button>
+        <nav id="main-nav" aria-label="Main navigation">
+            <a href="index.html#lessons">Lessons</a>
+            <a href="teachers.html">Teachers</a>
+            <a href="ourstory.html">Our Story</a>
+            <a class="request-link" href="request.html" aria-current="page">
+                Request a Lesson
+            </a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Request a Lesson</h1>
+        <p>
+            The USD 648 package includes 12 live, one-on-one online lessons.
+            Each lesson lasts one hour and takes place once a week.
+        </p>
+        <p>All fields are required.</p>
+
+        <form action="request-summary.html" method="get">
+            <p>
+                <label for="student-name">Student name</label>
+                <input type="text" id="student-name" name="student"
+                    autocomplete="name" required>
+            </p>
+
+            <p>
+                <label for="instrument">Instrument or voice</label>
+                <select id="instrument" name="instrument" required>
+                    <option value="">Choose a lesson</option>
+                    <option value="Piano">Piano</option>
+                    <option value="Violin">Violin</option>
+                    <option value="Classical Guitar">Classical Guitar</option>
+                    <option value="Flute">Flute</option>
+                    <option value="Voice">Voice</option>
+                    <option value="Drums">Drums</option>
+                </select>
+            </p>
+
+            <p>
+                <label for="goal">What would you like to learn?</label>
+                <textarea id="goal" name="goal" rows="4" required></textarea>
+            </p>
+
+            <button type="submit">Review Lesson Request</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>Keystone Conservatory</p>
+    </footer>
+</body>
+</html>

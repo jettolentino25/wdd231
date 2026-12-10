@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lesson Request Summary | Keystone Conservatory</title>
+    <meta name="description"
+        content="Review your Keystone Conservatory lesson request and package details.">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;700&amp;display=swap">
+    <link rel="stylesheet" href="styles/base.css">
+    <script type="module" src="scripts/navigation.js"></script>
+    <script type="module" src="scripts/request-summary.js"></script>
+</head>
+<body>
+    <p class="top-banner">Live Online Music Lessons</p>
+
+    <header>
+        <a class="brand" href="index.html">
+            <img src="images/logo.png" alt="Keystone Conservatory home"
+                width="650" height="217">
+        </a>
+        <button type="button" id="menu-button" aria-controls="main-nav"
+            aria-expanded="false" hidden>
+            Menu
+        </button>
+        <nav id="main-nav" aria-label="Main navigation">
+            <a href="index.html#lessons">Lessons</a>
+            <a href="teachers.html">Teachers</a>
+            <a href="ourstory.html">Our Story</a>
+            <a class="request-link" href="request.html">Request a Lesson</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Lesson Request Summary</h1>
+
+        <p id="missing-request">
+            Complete the lesson request form to see your details here.
+        </p>
+
+        <section id="request-details" aria-labelledby="details-heading" hidden>
+            <h2 id="details-heading">Your Lesson Request</h2>
+            <dl>
+                <dt>Student name</dt>
+                <dd id="summary-student"></dd>
+
+                <dt>Instrument or voice</dt>
+                <dd id="summary-instrument"></dd>
+
+                <dt>Learning goal</dt>
+                <dd id="summary-goal"></dd>
+
+                <dt>Package</dt>
+                <dd>USD 648 for 12 weekly, one-hour, one-on-one lessons.</dd>
+            </dl>
+        </section>
+
+        <p><a href="request.html">Back to the lesson request form</a></p>
+    </main>
+
+    <footer>
+        <p>Keystone Conservatory</p>
+    </footer>
+</body>
+</html>

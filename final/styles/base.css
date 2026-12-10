@@ -6,13 +6,18 @@ body {
     line-height: 1.6;
 }
 
-header,
 main,
 footer {
     padding: 1rem;
 }
 
 header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 0.35rem 1rem;
     border-bottom: 2px solid #b28a4a;
 }
 
@@ -25,9 +30,33 @@ h2 {
     text-transform: uppercase;
 }
 
+.top-banner {
+    margin: 0;
+    padding: 0.5rem 1rem;
+    background-color: #10263a;
+    color: #faf7ee;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+}
+
+.brand {
+    color: inherit;
+    font-weight: 700;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+.brand img {
+    display: block;
+    width: clamp(9rem, 18vw, 15rem);
+    height: auto;
+}
+
 #main-nav {
     display: flex;
     flex-direction: column;
+    flex-basis: 100%;
     gap: 0.75rem;
 }
 
@@ -39,19 +68,13 @@ h2 {
     color: inherit;
 }
 
-@media (min-width: 640px) {
-    #menu-button {
-        display: none;
-    }
-
-    #main-nav[hidden] {
-        display: flex;
-    }
-
-    #main-nav {
-        flex-direction: row;
-        gap: 1.25rem;
-    }
+#main-nav .request-link {
+    display: inline-block;
+    padding: 0.5rem 0.85rem;
+    border-radius: 0.5rem;
+    background-color: #10263a;
+    color: #faf7ee;
+    text-decoration: none;
 }
 
 .hero {
@@ -66,10 +89,13 @@ h2 {
     height: auto;
 }
 
-@media (min-width: 640px) {
-    .hero {
-        grid-template-columns: 1fr 1fr;
-    }
+.recital-banner {
+    display: block;
+    width: calc(100% + 2rem);
+    height: clamp(14rem, 30vw, 30rem);
+    margin: -1rem -1rem 1.5rem;
+    object-fit: cover;
+    object-position: center;
 }
 
 .lesson-grid {
@@ -97,68 +123,6 @@ h2 {
     padding: 0.75rem;
 }
 
-.top-banner {
-    margin: 0;
-    padding: 0.5rem 1rem;
-    background-color: #10263a;
-    color: #faf7ee;
-    text-align: center;
-    text-transform: uppercase;
-    letter-spacing: 0.15em;
-}
-
-header {
-    display: flex;
-    align-items: center;
-    padding: 0.35rem 1rem;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 1rem;
-}
-
-.brand {
-    color: inherit;
-    font-weight: 700;
-    text-decoration: none;
-    text-transform: uppercase;
-}
-
-#main-nav {
-    flex-basis: 100%;
-}
-
-#main-nav .request-link {
-    display: inline-block;
-    padding: 0.5rem 0.85rem;
-    border-radius: 0.5rem;
-    background-color: #10263a;
-    color: #faf7ee;
-    text-decoration: none;
-}
-
-@media (min-width: 640px) {
-    #main-nav {
-        flex-basis: auto;
-        align-items: center;
-        flex-wrap: wrap;
-    }
-}
-
-.recital-banner {
-    display: block;
-    width: calc(100% + 2rem);
-    height: clamp(14rem, 30vw, 30rem);
-    margin: -1rem -1rem 1.5rem;
-    object-fit: cover;
-    object-position: center;
-}
-
-.brand img {
-    display: block;
-    width: clamp(9rem, 18vw, 15rem);
-    height: auto;
-}
-
 .story-portrait {
     max-width: 960px;
     margin: 2rem auto;
@@ -168,4 +132,26 @@ header {
     display: block;
     width: 100%;
     height: auto;
+}
+
+@media (min-width: 640px) {
+    #menu-button {
+        display: none;
+    }
+
+    #main-nav[hidden] {
+        display: flex;
+    }
+
+    #main-nav {
+        flex-direction: row;
+        flex-basis: auto;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 1.25rem;
+    }
+
+    .hero {
+        grid-template-columns: 1fr 1fr;
+    }
 }

@@ -323,3 +323,19 @@ h2 {
 .brand[aria-current="page"] {
     box-shadow: 0 3px 0 #b28a4a;
 }
+#menu-button::before {
+    content: "";
+    display: inline-block;
+    width: 1em;
+    height: 0.7em;
+    margin-inline-end: 0.4em;
+    vertical-align: 0.05em;
+    background: linear-gradient(
+        to bottom,
+        currentColor 0% 20%,
+        transparent 20% 40%,
+        currentColor 40% 60%,
+        transparent 60% 80%,
+        currentColor 80% 100%
+    );
+}

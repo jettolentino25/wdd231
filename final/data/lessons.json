@@ -3,6 +3,36 @@
         "instrument": "Piano",
         "teacher": "Maya Reyes",
         "startsAt": "2026-12-12T10:00:00+08:00",
-        "rate": 750
+        "rate": 648
+    },
+    {
+        "instrument": "Violin",
+        "teacher": "Sofia Cruz",
+        "startsAt": "2026-12-12T13:00:00+08:00",
+        "rate": 648
+    },
+    {
+        "instrument": "Classical Guitar",
+        "teacher": "Daniel Santos",
+        "startsAt": "2026-12-12T15:00:00+08:00",
+        "rate": 648
+    },
+    {
+        "instrument": "Flute",
+        "teacher": "Elena Garcia",
+        "startsAt": "2026-12-13T10:00:00+08:00",
+        "rate": 648
+    },
+    {
+        "instrument": "Voice",
+        "teacher": "Isabel Mendoza",
+        "startsAt": "2026-12-13T13:00:00+08:00",
+        "rate": 648
+    },
+    {
+        "instrument": "Drums",
+        "teacher": "Gabriel Flores",
+        "startsAt": "2026-12-13T15:00:00+08:00",
+        "rate": 648
     }
 ]

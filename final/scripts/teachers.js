@@ -6,9 +6,10 @@ const dateFormat = new Intl.DateTimeFormat(undefined, {
     timeStyle: "short"
 });
 
-const priceFormat = new Intl.NumberFormat(undefined, {
+const priceFormat = new Intl.NumberFormat("en-US", {
     style: "currency",
-    currency: "USD"
+    currency: "USD",
+    currencyDisplay: "code"
 });
 
 async function loadLessons() {
@@ -28,10 +29,13 @@ async function loadLessons() {
             const time = document.createElement("p");
             const rate = document.createElement("p");
 
+            const firstLesson = dateFormat.format(new Date(lesson.startsAt));
+            const packagePrice = priceFormat.format(lesson.rate);
+
             title.textContent = lesson.instrument;
             teacher.textContent = `Teacher: ${lesson.teacher}`;
-            time.textContent = `Local time: ${dateFormat.format(new Date(lesson.startsAt))}`;
-            rate.textContent = `Rate: ${priceFormat.format(lesson.rate)} per lesson`;
+            time.textContent = `First lesson (your local time): ${firstLesson}`;
+            rate.textContent = `${packagePrice} for 12 one-on-one lessons (1 hour each, once a week)`;
 
             card.append(title, teacher, time, rate);
             offerings.append(card);

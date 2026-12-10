@@ -12,6 +12,47 @@ const priceFormat = new Intl.NumberFormat("en-US", {
     currencyDisplay: "code"
 });
 
+function createLessonCard(lesson) {
+    const card = document.createElement("article");
+
+    const title = document.createElement("h3");
+    title.textContent = `${lesson.teacher} — ${lesson.instrument}`;
+    card.append(title);
+
+    if (lesson.image) {
+        const photo = document.createElement("img");
+        photo.src = lesson.image;
+        photo.alt = "";
+        photo.width = lesson.imageWidth;
+        photo.height = lesson.imageHeight;
+        photo.loading = "lazy";
+        card.append(photo);
+    }
+
+    if (lesson.country) {
+        const country = document.createElement("p");
+        country.textContent = `Based in ${lesson.country}`;
+        card.append(country);
+    }
+
+    if (lesson.bio) {
+        const bio = document.createElement("p");
+        bio.textContent = lesson.bio;
+        card.append(bio);
+    }
+
+    const time = document.createElement("p");
+    const firstLesson = dateFormat.format(new Date(lesson.startsAt));
+    time.textContent = `First lesson (your local time): ${firstLesson}`;
+
+    const rate = document.createElement("p");
+    const packagePrice = priceFormat.format(lesson.rate);
+    rate.textContent = `${packagePrice} for 12 weekly, one-hour, one-on-one lessons`;
+
+    card.append(time, rate);
+    return card;
+}
+
 async function loadLessons() {
     try {
         const response = await fetch(lessonUrl);
@@ -21,25 +62,14 @@ async function loadLessons() {
         }
 
         const lessons = await response.json();
+        const cards = lessons.map(createLessonCard);
 
-        lessons.forEach((lesson) => {
-            const card = document.createElement("article");
-            const title = document.createElement("h3");
-            const teacher = document.createElement("p");
-            const time = document.createElement("p");
-            const rate = document.createElement("p");
+        if (cards.length === 0) {
+            offerings.textContent = "No lesson openings are available right now.";
+            return;
+        }
 
-            const firstLesson = dateFormat.format(new Date(lesson.startsAt));
-            const packagePrice = priceFormat.format(lesson.rate);
-
-            title.textContent = lesson.instrument;
-            teacher.textContent = `Teacher: ${lesson.teacher}`;
-            time.textContent = `First lesson (your local time): ${firstLesson}`;
-            rate.textContent = `${packagePrice} for 12 one-on-one lessons (1 hour each, once a week)`;
-
-            card.append(title, teacher, time, rate);
-            offerings.append(card);
-        });
+        offerings.replaceChildren(...cards);
     } catch (error) {
         offerings.textContent = "Lessons could not be loaded. Please try again later.";
         console.error(error);

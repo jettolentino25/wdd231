@@ -1,5 +1,9 @@
+import { setupPackageDialog } from "./package-dialog.js";
+
 const offerings = document.querySelector("#lesson-offerings");
+const instrumentFilter = document.querySelector("#instrument-filter");
 const lessonUrl = new URL("../data/lessons.json", import.meta.url);
+const storageKey = "keystone-preferred-instrument";
 
 const dateFormat = new Intl.DateTimeFormat(undefined, {
     dateStyle: "medium",
@@ -54,6 +58,15 @@ function createLessonCard(lesson) {
     return card;
 }
 
+function filterLessons() {
+    const selectedInstrument = instrumentFilter.value;
+
+    offerings.querySelectorAll("article").forEach((card) => {
+        card.hidden = selectedInstrument !== "" &&
+            card.dataset.instrument !== selectedInstrument;
+    });
+}
+
 async function loadLessons() {
     try {
         const response = await fetch(lessonUrl);
@@ -82,27 +95,12 @@ async function loadLessons() {
     }
 }
 
-const packageButton = document.querySelector("#open-package-details");
-const packageDialog = document.querySelector("#package-details");
-
-packageButton.addEventListener("click", () => {
-    packageDialog.showModal();
-});
-
-const instrumentFilter = document.querySelector("#instrument-filter");
-const storageKey = "keystone-preferred-instrument";
+setupPackageDialog();
 
 const savedInstrument = localStorage.getItem(storageKey);
+
 if (Array.from(instrumentFilter.options).some((option) => option.value === savedInstrument)) {
     instrumentFilter.value = savedInstrument;
-}
-
-function filterLessons() {
-    const selectedInstrument = instrumentFilter.value;
-
-    offerings.querySelectorAll("article").forEach((card) => {
-        card.hidden = selectedInstrument !== "" && card.dataset.instrument !== selectedInstrument;
-    });
 }
 
 instrumentFilter.addEventListener("change", () => {

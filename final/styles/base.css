@@ -158,3 +158,14 @@ header {
     width: clamp(9rem, 18vw, 15rem);
     height: auto;
 }
+
+.story-portrait {
+    max-width: 960px;
+    margin: 2rem auto;
+}
+
+.story-portrait img {
+    display: block;
+    width: 100%;
+    height: auto;
+}

@@ -313,16 +313,7 @@ h2 {
 .brand[aria-current="page"] {
     box-shadow: 0 3px 0 #b28a4a;
 }
-#main-nav a[aria-current="page"] {
-    font-weight: 700;
-    text-decoration: underline;
-    text-decoration-thickness: 0.18em;
-    text-underline-offset: 0.25em;
-}
 
-.brand[aria-current="page"] {
-    box-shadow: 0 3px 0 #b28a4a;
-}
 #menu-button::before {
     content: "";
     display: inline-block;
